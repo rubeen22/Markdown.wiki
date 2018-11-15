@@ -1,4 +1,7 @@
-Welcome to the Markdown wiki!
+# Mejores skins del League of Legends
 
-[Page1](Page_1)
-[Page 2](Page%202)
+#### Aquí veremos las mejores skins del lol a gusto personal
+
+![](http://www.santos.sp.gov.br/static/files_www/field/image/league-of-legends-.jpg)
+
+[Next](Page_1)
