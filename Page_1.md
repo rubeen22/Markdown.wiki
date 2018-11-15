@@ -1,2 +1,3 @@
 Esta es la primera
-[Page](Page_1)
+[Page](Page_2)
+[Home](Home)
