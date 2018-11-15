@@ -1,3 +1,3 @@
 Welcome to the Markdown wiki!
 
-[Page](Page 1)
+[Page](Page_1)
