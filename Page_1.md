@@ -1,3 +1,3 @@
 Esta es la primera
-[Page](Page_2)
+[Next](Page_2)
 [Home](Home)
